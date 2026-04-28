@@ -1,0 +1,20 @@
+{
+    "name": "Popups.Sample",
+    "rootNamespace": "Popups.Sample",
+    "references": [
+        "Popups.Core",
+        "Popups.Unity",
+        "Popups.Addressables",
+        "UniTask",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

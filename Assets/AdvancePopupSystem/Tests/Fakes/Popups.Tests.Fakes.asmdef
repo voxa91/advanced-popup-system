@@ -1,0 +1,20 @@
+{
+    "name": "Popups.Tests.Fakes",
+    "rootNamespace": "Popups.Tests.Fakes",
+    "references": [
+        "Popups.Core",
+        "Popups.Unity",
+        "UniTask"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,19 @@
+{
+    "name": "Popups.Editor",
+    "rootNamespace": "Popups.Editor",
+    "references": [
+        "Popups.Core",
+        "Popups.Unity"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,20 @@
+{
+    "name": "Popups.Addressables",
+    "rootNamespace": "Popups.Addressables",
+    "references": [
+        "Popups.Core",
+        "Popups.Unity",
+        "UniTask",
+        "Unity.Addressables",
+        "Unity.ResourceManager"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
